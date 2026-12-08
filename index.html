@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0A203B">
+<title>LUDENS X GANESYA</title>
+<link rel="icon" type="image/svg+xml" href="images/icons/LudensLoad.svg">
+<link rel="preload" as="font" href="fonts/El_Messiri/ElMessiri-VariableFont_wght.ttf" type="font/ttf" crossorigin>
+<link rel="preload" as="font" href="fonts/creato_display/CreatoDisplay-Regular.otf" type="font/otf" crossorigin>
+<link rel="preload" as="font" href="fonts/Notable/Notable-Regular.ttf" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/ganesya.css">
+<link rel="stylesheet" href="css/v8.css">
+<link rel="stylesheet" href="css/v85.css">
+<link rel="stylesheet" href="css/v9.css">
+<link rel="stylesheet" href="css/sections/kingdoms-v9.css">
+<link rel="stylesheet" href="css/v9-beta.css">
+<link rel="stylesheet" href="css/handoff-smooth.css">
+<script>
+if("scrollRestoration" in history)history.scrollRestoration="manual";
+if(location.hash==="#landing")history.replaceState(null,"",location.pathname+location.search);
+</script>
+</head>
+<body class="loading light-bg ganesya-page v8">
+
+<!-- Loading menyiapkan pengalaman pertama tanpa menunggu seluruh galeri -->
+<div id="preloader" aria-live="polite">
+  <div class="preloader-inner"><span class="preloader-logo" role="img" aria-label="Ludens sedang memuat"></span></div>
+</div>
+
+<!-- BUILDING CustomCursor -->
+<div id="custom-cursor" aria-hidden="true"></div>
+<script src="js/sections/customcursor.js"></script>
+<div class="handoff-transition" id="handoff-transition" aria-hidden="true"><div class="handoff-silhouette"></div></div>
+
+<header class="gn-nav" id="gn-nav">
+  <a class="gn-brand" href="#top" aria-label="Ludens × Ganesya"><img class="gn-brand-img" src="images/logos/ludxganvector_log.svg" alt="Ludens × Ganesya"></a>
+
+  <nav class="gn-links" id="gn-links" aria-label="Navigasi Museum Ganesya">
+    <a href="#tentang">Tentang</a>
+    <a href="#sejarah">Sejarah</a>
+    <a href="#koleksi">Koleksi</a>
+    <a href="#kunjungi">Kunjungi</a>
+    <a class="gn-sadrajya-link" href="#landing" aria-label="Buka bagian Sadrajya"><img src="images/logos/sadrajya_log.svg" alt="Sadrajya"></a>
+  </nav>
+
+  <button class="gn-burger" id="gn-burger" type="button" aria-expanded="false" aria-controls="gn-links" aria-label="Buka menu">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<header class="navbar">
+  <a href="#landing" class="navbar-logo" aria-label="Ludens × Ganesya"><img class="navbar-brand-img" src="images/logos/ludxganvector_log.svg" alt="Ludens × Ganesya"></a>
+  <nav class="navbar-right" id="ludens-menu" aria-label="Navigasi Ludens">
+    <a class="navbar-link" href="#intro">Story</a>
+    <a class="navbar-link" href="#kingdoms">Kingdoms</a>
+    <a class="navbar-link" href="#jimat">Cards</a>
+    <a class="navbar-link" href="#anvesha-layout">Minigames</a>
+    <a class="navbar-link" id="about-btn" href="#team">About Us</a>
+    <a class="navbar-link navbar-ganesya-logo" href="#top" aria-label="Museum Ganesya"><img src="images/logos/ganesha_log.svg" alt="Museum Ganesya"></a>
+  </nav>
+  <button class="navbar-menu-toggle" id="ludens-menu-toggle" type="button" aria-expanded="false" aria-controls="ludens-menu" aria-label="Buka navigasi Ludens"><span></span><span></span><span></span></button>
+</header>
+
+<main id="top">
+
+
+  <!-- ============ HERO ============ -->
+  <section class="gn-hero" aria-labelledby="gn-hero-title">
+    <div class="gn-hero-bg" aria-hidden="true"></div>
+    <div class="gn-hero-inner">
+      <h1 class="gn-hero-title" id="gn-hero-title">
+        <img class="gn-hero-logo" src="images/logos/ganesha_log.svg" alt="Museum Ganesya">
+      </h1>
+      <p>Museum Ganesya merawat jejak peradaban Malang, dari masa Mataram Kuno hingga kejayaan Majapahit. Di sini, peninggalan masa lampau bukan sekadar benda yang dipajang, melainkan saksi bisu perjalanan manusia yang menyimpan cerita tentang kehidupan, kepercayaan, tradisi, dan perjuangan dalam mempertahankan peradaban.</p>
+      <a class="gn-btn" href="#tentang">Jelajahi Museum <span aria-hidden="true">↓</span></a>
+    </div>
+  </section>
+
+  <!-- ============ TENTANG ============ -->
+  <section class="gn-about" id="tentang" aria-labelledby="gn-about-title">
+    <div class="gn-wrap">
+      <div class="gn-about-grid">
+        <div class="gn-reveal">
+          <span class="gn-kicker">Tentang Museum</span>
+          <h2 id="gn-about-title">Merawat Warisan, Mengenal Peradaban</h2>
+          <figure class="gn-about-figure">
+            <img src="images/bg/tentang_bg.png" alt="Ruang pamer Museum Ganesya dengan topeng dan artefak" loading="lazy" decoding="async">
+          </figure>
+        </div>
+        <div class="gn-about-copy gn-reveal">
+          <p>Museum Ganesya berdiri sebagai ruang temu antara masa lalu Museum Ganesya (Gelar Indonesia Budaya) diresmikan pada 12 Juli 2019 oleh Hawai Group Malang sebagai destinasi eduwisata yang berfokus pada pelestarian sejarah dan budaya Nusantara. Pemilihan nama "Ganesya" mengacu pada sosok Dewa Ganesha yang melambangkan ilmu pengetahuan, kearifan, dan kecerdasan. Hadirnya museum ini dilatarbelakangi oleh komitmen untuk menyediakan wadah edukasi interaktif bagi generasi muda di Malang yang dikenal sebagai kota pelajar, sekaligus menjadi pusat dokumentasi jejak peradaban masa lalu agar tidak tergerus zaman.dan masa kini. Koleksi arkeologis, etnografis, dan seni yang tersimpan di dalamnya adalah saksi bisu perjalanan panjang masyarakat Jawa Timur — dari relief candi, mata uang kuno, hingga topeng dan alat musik tradisional.</p>     
+
+          <p>Museum Ganesya menyajikan beragam koleksi yang berkaitan dengan kehidupan masyarakat dan peradaban masa lampau, mulai dari artefak arkeologi, keramik, tembikar, topeng tradisional, wayang, hingga berbagai benda seni dan budaya Nusantara. Koleksi tersebut memberikan gambaran mengenai perkembangan kehidupan, tradisi, serta peninggalan sejarah yang menjadi bagian dari identitas bangsa Indonesia.Setiap sudut museum dirancang agar pengunjung dapat membaca konteks, bukan sekadar melihat benda. Melalui tata pamer yang hangat dan narasi yang dekat, Ganesya mengajak kita memahami bahwa warisan bukanlah barang mati, melainkan akar yang terus hidup.</p>
+
+          <p>
+            Melalui penyajian koleksi dan informasi sejarah, Museum Ganesya berupaya menjadi ruang pembelajaran yang memperkenalkan nilai-nilai budaya kepada generasi sekarang sekaligus meningkatkan kesadaran masyarakat akan pentingnya menjaga dan melestarikan warisan budaya Indonesia.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SEJARAH ============ -->
+  <section class="gn-history" id="sejarah" aria-labelledby="gn-history-title">
+    <div class="gn-history-head gn-reveal">
+      <h2 class="gn-history-title" id="gn-history-title"><span>Linimasa</span><span>Sejarah</span></h2>
+    </div>
+
+    <div class="gn-wrap">
+      <div class="gn-history-viewport" tabindex="0" aria-label="Linimasa sejarah, geser mendatar untuk menjelajah enam kerajaan">
+        <div class="gn-history-strip">
+          <div class="gn-timeline" role="tablist" aria-label="Enam kerajaan" aria-orientation="horizontal" id="gn-timeline">
+            <button class="gn-era" type="button" role="tab" id="gn-era-mat" aria-selected="true" aria-controls="gn-era-stage" data-era="0" data-copy="Kerajaan Mataram Kuno merupakan salah satu kerajaan bercorak Hindu-Buddha yang berkembang di Pulau Jawa sejak abad ke-8 Masehi. Kerajaan ini mengalami perkembangan dalam dua wilayah kekuasaan, yaitu Jawa Tengah yang dipengaruhi Dinasti Sanjaya dan Syailendra, serta Jawa Timur yang berkembang pada masa pemerintahan Mpu Sindok dengan berdirinya Dinasti Isyana sekitar abad ke-10. Perkembangan kerajaan ini meninggalkan berbagai bukti sejarah berupa prasasti dan bangunan suci yang menggambarkan kehidupan masyarakat pada masa itu, termasuk sistem pemerintahan, kegiatan sosial, ekonomi, serta kepercayaan keagamaan.">Kerajaan Mataram Kuno</button>
+            <button class="gn-era" type="button" role="tab" id="gn-era-sri" aria-selected="false" aria-controls="gn-era-stage" data-era="1" data-copy="Kerajaan Sriwijaya merupakan salah satu kerajaan maritim besar di Nusantara yang berkembang sejak abad ke-7 Masehi dengan pusat kekuasaan di wilayah Sumatra Selatan. Dikenal sebagai pusat perdagangan dan penyebaran agama Buddha, Sriwijaya memiliki peran penting dalam menghubungkan jalur perdagangan internasional antara India, Tiongkok, dan kawasan Asia Tenggara melalui Selat Malaka. Keberadaan kerajaan ini dibuktikan melalui berbagai prasasti, salah satunya Prasasti Kedukan Bukit tahun 682 M yang mencatat perjalanan Dapunta Hyang dalam membangun kekuatan Sriwijaya. Kejayaannya menjadi bukti bahwa masyarakat Nusantara telah memiliki kemampuan pelayaran, perdagangan, dan hubungan antarkerajaan sejak masa lampau.">Kerajaan Sriwijaya</button>
+            <button class="gn-era" type="button" role="tab" id="gn-era-kan" aria-selected="false" aria-controls="gn-era-stage" data-era="2" data-copy="Kerajaan Kanjuruhan merupakan salah satu kerajaan awal yang berkembang di wilayah Malang, Jawa Timur, sekitar abad ke-8 Masehi. Keberadaannya diketahui melalui Prasasti Dinoyo yang berangka tahun 682 Saka atau 760 Masehi, yang menceritakan pemerintahan Raja Dewa Singha dan putranya, Gajayana. Pada masa pemerintahan Gajayana, Kanjuruhan mengalami perkembangan dalam bidang pemerintahan, kehidupan masyarakat, dan keagamaan, khususnya pemujaan terhadap Resi Agastya. Prasasti tersebut juga mencatat pembangunan tempat suci dan pembuatan arca Agastya dari batu sebagai pengganti arca sebelumnya yang terbuat dari kayu cendana. Jejak peradaban Kanjuruhan menjadi bagian penting dalam sejarah awal Malang dan memperlihatkan berkembangnya tradisi Hindu serta kehidupan masyarakat Jawa Timur pada masa lampau.">Kerajaan Kanjuruhan</button>
+            <button class="gn-era" type="button" role="tab" id="gn-era-ked" aria-selected="false" aria-controls="gn-era-stage" data-era="3" data-copy="Kerajaan Kediri, yang juga dikenal sebagai Kerajaan Panjalu, merupakan kerajaan Hindu yang berkembang di Jawa Timur setelah pembagian wilayah kekuasaan Raja Airlangga menjadi Janggala dan Panjalu sekitar abad ke-11 Masehi. Kerajaan ini berpusat di Daha dan mencapai masa kejayaan pada masa pemerintahan Raja Sri Jayabaya. Selain perkembangan pemerintahan dan perdagangan, Kediri dikenal memiliki kemajuan dalam bidang kesusastraan, salah satunya melalui Kakawin Bharatayuddha karya Mpu Sedah dan Mpu Panuluh yang menggambarkan peperangan antara Pandawa dan Kurawa. Peninggalan prasasti, situs, serta candi menjadi bukti perkembangan kehidupan sosial, keagamaan, dan kebudayaan masyarakat pada masa Kerajaan Kediri sebelum berakhirnya kekuasaan pada tahun 1222 M.">Kerajaan Kediri</button>
+            <button class="gn-era" type="button" role="tab" id="gn-era-si" aria-selected="false" aria-controls="gn-era-stage" data-era="4" data-copy="Kerajaan Singhasari merupakan kerajaan bercorak Hindu-Buddha yang berkembang di wilayah Malang, Jawa Timur, dan didirikan oleh Ken Arok pada tahun 1222 M. Kerajaan ini mengalami perkembangan penting melalui pergantian beberapa penguasa hingga mencapai masa kejayaan pada pemerintahan Raja Kertanegara. Pada masa pemerintahannya, Singhasari memperluas hubungan politik dan perdagangan dengan wilayah luar Jawa melalui Ekspedisi Pamalayu pada tahun 1275 M. Kehidupan masyarakatnya meninggalkan berbagai peninggalan berupa arca, benda logam, perhiasan, keramik, dan benda-benda yang berkaitan dengan kegiatan sehari-hari. Di Museum Ganesya, peninggalan yang dikaitkan dengan masa Singhasari diperkenalkan melalui koleksi emas, perunggu, manik-manik, dan keramik sebagai gambaran perkembangan seni, perdagangan, serta kehidupan masyarakat Jawa kuno.">Kerajaan Singhasari</button>
+            <button class="gn-era" type="button" role="tab" id="gn-era-maj" aria-selected="false" aria-controls="gn-era-stage" data-era="5" data-copy="Kerajaan Majapahit merupakan salah satu kerajaan besar dalam sejarah Nusantara yang didirikan oleh Raden Wijaya pada tahun 1293 M dan berpusat di Trowulan, Jawa Timur. Kerajaan ini mencapai puncak kejayaannya pada masa pemerintahan Hayam Wuruk dengan dukungan Mahapatih Gajah Mada, yang dikenal melalui Sumpah Palapa dan upaya memperluas pengaruh Majapahit di berbagai wilayah Nusantara. Kehidupan masyarakatnya berkembang dalam bidang pertanian, perdagangan, seni, arsitektur, dan kebudayaan. Jejak kejayaan tersebut dapat dikenali melalui peninggalan berupa terakota, keramik, peralatan rumah tangga, arca, serta berbagai artefak yang menggambarkan kehidupan masyarakat pada masa itu. Koleksi terakota dan perabotan masyarakat Majapahit juga menjadi salah satu bagian penting yang diperkenalkan di Museum Ganesya">Kerajaan Majapahit</button>
+          </div>
+          <div class="gn-era-stage" id="gn-era-stage" role="tabpanel" aria-labelledby="gn-era-mat">
+            <div class="gn-era-glow" aria-hidden="true"></div>
+            <div class="gn-era-hotspots" aria-label="Pilih bagian linimasa"></div>
+          </div>
+        </div>
+      </div>
+      <p class="gn-history-copy" id="gn-era-copy">Mataram Kuno meninggalkan candi batu yang menandai kehidupan agraris dan spiritual di Jawa.</p>
+    </div>
+  </section>
+
+  <!-- ============ KOLEKSI ============ -->
+  <section class="gn-koleksi" id="koleksi" aria-label="Koleksi Museum">
+    <div class="gn-rows" id="gn-rows" aria-hidden="true"></div>
+  </section>
+
+  <!-- ============ KUNJUNGI + PETA 3D ============ -->
+  <section class="gn-visit" id="kunjungi" aria-labelledby="gn-visit-title">
+    <div class="gn-wrap">
+      <div class="gn-visit-grid">
+
+        <div class="gn-map-frame" id="gn-map-frame">
+          <iframe class="gn-map-preview" title="Peta Google Museum Ganesya" src="https://maps.google.com/maps?q=Museum%20Ganesya&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" tabindex="-1" aria-hidden="true"></iframe>
+          <a class="gn-map-open" href="https://maps.app.goo.gl/oDHAkLMP71BhUc5r6" target="_blank" rel="noopener noreferrer" aria-label="Buka lokasi Museum Ganesya di Google Maps"></a>
+          <span class="gn-map-badge">Buka di Google Maps ↗</span>
+        </div>
+
+        <div class="gn-visit-copy gn-reveal">
+          <h2 id="gn-visit-title"><img class="gn-visit-logo" src="images/logos/kunjungiganesya_log.svg" alt="Kunjungi Ganesya"></h2>
+          <p>Rasakan langsung atmosfer museum. Telusuri galeri, pelajari sejarah dan kisah dibalik setiap puing berharga, dan temukan detail yang tidak terlihat dari layar kaca. Buka pratinjau Google Maps untuk melihat lokasi dan rute menuju Museum Ganesya.</p>
+
+          <img class="gn-ticket-art" src="images/logos/hargatiket_log.svg" alt="Informasi harga tiket Museum Ganesya">
+          <a class="gn-btn gn-ticket-cta" id="gn-ticket-btn" href="https://hawaigroup.id/tiket?utm_source=ig&amp;utm_medium=social&amp;utm_content=link_in_bio&amp;fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAac222VolMBgow6sqZjhwjtR2j9GOf46hbihUC8v64LErsrLVh8dKc_ZUG8_yw_aem_wf1d.wJOb4wPs_WCmG0JvJQ" target="_blank" rel="noopener noreferrer">Dapatkan Tiket <span aria-hidden="true">↗</span></a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ BRIDGE / HAND-OFF ============ -->
+  <section class="gn-bridge" id="jembatan" aria-labelledby="gn-bridge-title">
+    <div class="gn-bridge-pin">
+      <div class="gn-bridge-copy" id="gn-bridge-copy">
+        <span class="gn-kicker">Dari museum ke meja permainan</span>
+        <img class="gn-bridge-mark" src="images/logos/sadrajyagold_log.svg" alt="Sadrajya">
+        <h2 id="gn-bridge-title">Setiap artefak punya cerita.<br><em>Setiap cerita jadi permainan.</em></h2>
+      </div>
+
+      <div class="gn-bridge-box" aria-hidden="true"></div>
+      <span class="gn-scroll-cue" id="gn-scroll-cue" aria-hidden="true">Scroll untuk masuk</span>
+    </div>
+  </section>
+
+
+
+<!-- BUILDING LandingPage -->
+<section class="landing" id="landing" data-theme="light">
+  <div class="landing-track">
+
+    <div class="pane pane-home">
+      <div class="hero-left">
+        <img class="logo-sadrajya" src="images/logos/sadrajya_log.svg" alt="Sadrajya">
+        <p class="landing-intro-copy"></p> <!-- Deleted by vex -->
+        <div class="hero-actions">
+          <button class="btn btn-dark btn-explore" id="btn-explore" type="button">Eksplor Sadrajya</button>
+          <button class="btn btn-dark" id="btn-anvesha" type="button" aria-pressed="false">Cek Anvesha</button>
+        </div>
+      </div>
+      <div class="hero-right">
+        <div class="scene">
+          <div class="shared-box-host" id="shared-box-host">
+            <canvas id="sadrajya-canvas" aria-label="Kotak 3D Sadrajya interaktif, klik untuk membuka, seret untuk memutar, gulir untuk zoom"></canvas>
+          </div>
+          <div class="anvesha-stage" aria-hidden="true">
+            <canvas id="anvesha-canvas" tabindex="0" aria-label="Kemasan Anvesha 3D. Klik bagian box mana pun untuk membuka atau menutup. Setelah kartu menyebar, klik kartu untuk membaliknya; seret untuk memutar box."></canvas>
+            <p id="anvesha-fallback" class="hint" hidden></p> <!-- Deleted by vex -->
+          </div>
+        </div>
+        <p class="hero-note">Sadrajya · Board Game</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BUILDING IntroducingSadrajya -->
+<section class="intro" id="intro" data-theme="light">
+  <div class="intro-sticky">
+    <div class="intro-bg" aria-hidden="true"></div>
+    <div class="char-bg" aria-hidden="true"></div>
+    <div class="intro-vignette" aria-hidden="true"></div>
+    <div class="intro-head"><span>INTRODUCING</span><span>LUDENS STUDIO</span></div>
+    <img class="gold-logo" src="images/logos/sadrajyagoldsub_log.svg" alt="Sadrajya">
+    <div class="chars" aria-hidden="true"></div>
+  </div>
+
+  <div class="intro-spacer" aria-hidden="true"></div>
+
+  <div class="lore" id="lore">
+    <div class="lore-copy">
+      <span class="eyebrow">SADRAJYA</span>
+      <h2>THE LORE</h2>
+      <p>Di era modern, manusia melangkah terlalu cepat hingga lupa pada akar sejarahnya, membuat jejak masa lalu memudar menjadi bayangan.</p>
+      <p>Melalui resonansi artefak Museum Ganesya Malang, Ruang Suci Waktu Ganesya terbuka. Sang penjaga ilmu pengetahuan dan kebijaksanaan menarik orang-orang modern ke dunia Sadrajya bersamaan dengan kerajaan pilihan mereka yang ikut terserap dari rentang sejarah.</p>
+      <p>Di sana, para pemain bersama kerajaannya di antara Kanjuruhan, Sriwijaya, Mataram, Kediri, Singhasari, dan Majapahit terjebak dalam pusaran Geger Geden Saklawase. Tiap kerajaan hadir bersama Raja, Ratu, dan Prajurit, serta menyimpan memori zaman pada barang antik yang hidup sebagai pusaka dan jimat.</p>
+      <p>Menuju pusat Ganesya adalah ujian ingatan sekaligus siasat di tengah intrik, gertakan, dan persaingan antar-kerajaan. Hanya penguasa yang merangkai warisan lintas zaman dan menjejak pusat Ganesya yang mampu menuntaskan ujian serta menemukan jalan pulang.</p>
+    </div>
+    <div class="charlore" tabindex="0" aria-label="Pilih kerajaan, scroll untuk menggeser">
+      <div class="charlore-track"></div>
+    </div>
+    <div class="kingdom-icons" aria-hidden="true"></div>
+  </div>
+</section>
+
+<!-- BUILDING TheSixKingdoms -->
+<section class="kingdoms" id="kingdoms" data-theme="light">
+  <div class="kingdoms-head">
+    <img class="kingdoms-logo" src="images/logos/thesixkingdoms_log.svg" alt="The Six Kingdoms">
+    <img class="kingdoms-icons-strip" src="images/icons/kerajaan_ic/kerajaan_ic_col.svg" alt="Enam lambang kerajaan">
+    <p class="eyebrow">THE SIX KINGDOMS</p>
+  </div>
+  <div id="kingdoms-list"></div>
+</section>
+
+<!-- BUILDING KartuJimat -->
+<section class="jimat" id="jimat" data-theme="light">
+  <div class="jimat-head">
+    <div class="jimat-sims" id="jimat-sims" aria-hidden="true"></div>
+    <h2 class="jimat-title"><span>KARTU</span><span>JIMAT</span></h2>
+  </div>
+  <div class="jimat-grid" id="jimat-grid"></div>
+</section>
+
+<!-- BUILDING KartuPusaka (ALPHA) -->
+<section class="pusaka" id="pusaka" data-theme="light">
+  <div class="pusaka-head">
+    <h2 class="pusaka-title"><span>KARTU</span><span>PUSAKA</span></h2>
+  </div>
+  <div class="pusaka-grid" id="pusaka-grid"></div>
+</section>
+
+<!-- BUILDING SadrajyaAnvesha -->
+<section class="sadrajya-anvesha" id="sadrajya-anvesha" data-theme="dark">
+  <div class="sa-inner">
+    <div class="sa-labels">
+      <span class="sa-label">INTRODUCING</span>
+      <span class="sa-label">LUDENS STUDIO</span>
+    </div>
+    <img class="sa-logo" src="images/logos/anvesha_log.svg" alt="Sadrajya Anvesha">
+  </div>
+</section>
+
+<!-- BUILDING AnveshaLayout -->
+<section class="anvesha-layout" id="anvesha-layout" data-theme="dark">
+  <div class="al-block" id="al-memora">
+    <div class="al-logo" data-logo="memora" role="img" aria-label="Memora"></div>
+    <div class="al-body">
+      <div class="al-left">
+        <div class="al-shape" aria-label="Preview Memora"></div>
+        <div class="al-btns">
+          <button class="btn btn-dark" type="button" data-rule="memora">Panduan Bermain</button>
+          <button class="btn btn-dark" id="btn-play-memora" type="button">Mainkan “Memora”</button>
+        </div>
+      </div>
+      <div class="al-right">
+        <p class="al-desc">Kabut lupa di zaman modern membuat banyak kenangan tenggelam di balik tirai waktu yang tertutup rapat. Di Ruang Suci Waktu Ganesya, para penjelajah melangkah perlahan menyingkap dua jejak secara bergantian, mencari benang merah yang saling berbalasan di antara jejak-jejak yang belum terungkap. Setiap kali dua jejak yang sepadan berhasil dipertemukan, satu ingatan yang sempat terputus kembali utuh, sementara jejak yang belum selaras kembali menghilang ke balik bayangan menunggu kejelian berikutnya.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="al-block" id="al-chatur">
+    <div class="al-logo" data-logo="chatur" role="img" aria-label="Chatur"></div>
+    <div class="al-body">
+      <div class="al-left">
+        <div class="al-shape" aria-label="Preview Chatur"></div>
+        <div class="al-btns">
+          <button class="btn btn-dark" type="button" data-rule="chatur">Panduan Bermain</button>
+        </div>
+      </div>
+      <div class="al-right">
+        <p class="al-desc">Di dalam Ruang Suci Waktu Ganesya, lembaran catatan masa lalu terurai menjadi potongan-potongan yang saling memanggil. Di tengah gema sejarah dari Museum Ganesya Malang, para pelintas dimensi saling bertanya dan menelusuri jejak dari sesamanya demi menyatukan empat bagian yang sejalan dalam satu kisah. Ketika satu kesatuan utuh akhirnya terangkai dan tersingkap di hadapan semua pihak, satu bab sejarah yang sempat pudar kembali hidup dan terbaca dengan jelas.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="al-block" id="al-rashi">
+    <div class="al-logo" data-logo="rashi" role="img" aria-label="Rashi"></div>
+    <div class="al-body">
+      <div class="al-left">
+        <div class="al-shape" aria-label="Preview Rashi"></div>
+        <div class="al-btns">
+          <button class="btn btn-dark" type="button" data-rule="rashi">Panduan Bermain</button>
+        </div>
+      </div>
+      <div class="al-right">
+        <p class="al-desc">Di tengah pusaran Geger Geden Saklawase, arus waktu mengalir serentak dan tak memberi jeda bagi siapa pun yang ragu. Di Ruang Suci Waktu Ganesya, tangan-tangan bekerja cepat menata serpihan yang berhamburan ke dalam enam susunan yang selaras, saling bertukar dengan pusaran di tengah arena sebelum tatanan kembali buyar. Hanya mereka yang mampu menertibkan seluruh susunan lebih dulu yang dapat menghentikan huru-hara gerak waktu.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="al-block" id="al-dwandra">
+    <div class="al-logo" data-logo="dwandra" role="img" aria-label="Dwandra"></div>
+    <div class="al-body">
+      <div class="al-left">
+        <div class="al-shape" aria-label="Preview Dwandra"></div>
+        <div class="al-btns">
+          <button class="btn btn-dark" type="button" data-rule="dwandra">Panduan Bermain</button>
+        </div>
+      </div>
+      <div class="al-right">
+        <p class="al-desc">Tidak semua jejak di Ruang Suci Waktu Ganesya membawa ketenangan; sebagian justru hadir sebagai sengketa dan beban yang enggan dilepaskan di tengah pergolakan. Di balik pusaran Sadrajya, para penjelajah saling mengambil lembaran secara tertutup untuk melepaskan keterikatan yang sepadan hingga tangan mereka terbebas dari sisa sengketa. Siapa pun yang masih menggenggam kartu Dwandra di akhir putaran menanggung sisa sengketa yang belum terselesaikan.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="al-sadrajya" id="al-sadrajya">
+    <div class="al-logo center" data-logo="sadrajya" role="img" aria-label="Sadrajya"></div>
+    <img class="al-sadrajya-wordmark" src="images/logos/sadrajyagoldsub_log.svg" alt="Sadrajya">
+    <div class="sadrajya-banner" id="sadrajya-banner">
+      <div class="banner-logo" aria-hidden="true"></div>
+      <div class="banner-chars" aria-hidden="true"></div>
+    </div>
+    <p class="al-desc center">Menuju pusat Ganesya adalah ujian ingatan sekaligus siasat di tengah intrik, gertakan, dan persaingan antar-kerajaan. Hanya penguasa yang merangkai warisan lintas zaman dan menjejak pusat Ganesya yang mampu menuntaskan ujian serta menemukan jalan pulang</p>
+    <div class="al-btns center">
+      <button class="btn btn-dark" type="button" data-rule="sadrajya">Panduan Bermain</button>
+      <a class="btn btn-dark" href="https://www.instagram.com/ludens.work/" target="_blank" rel="noopener noreferrer">Dapatkan “Sadrajya” <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- BUILDING TeamLudens -->
+<section class="team" id="team" data-theme="dark">
+  <div class="team-pin-wrap" id="team-pin-wrap">
+    <div class="team-pin">
+      <div class="team-intro"><span>INTRODUCING</span><span>LUDENS STUDIO</span></div>
+      <h2 class="team-title">LUDENS WORKS</h2>
+      <div class="team-viewport" id="team-viewport" tabindex="0" role="region" aria-label="Profil tim Ludens, geser mendatar untuk menjelajah">
+        <div class="team-track" id="team-track"></div>
+      </div>
+      <p class="team-hint">Geser untuk menjelajahi tim</p>
+    </div>
+  </div>
+
+  <div class="team-outro">
+    <div class="team-outro-top">
+      <p class="left">Ludens mengembangkan permainan dan pengalaman digital yang berangkat dari karakter serta kisah Nusantara.</p>
+      <p class="right">Kami menggabungkan riset, ilustrasi, desain, dan teknologi agar warisan budaya terasa dekat dan bisa dimainkan.</p>
+    </div>
+    <div class="team-outro-icon"><img src="images/icons/LudensLoad.svg" alt="Ludens"></div>
+
+    <div class="team-final" id="team-final" data-theme="light">
+      <div class="team-final-bg" aria-hidden="true"></div>
+      <img class="team-final-logo" src="images/logos/LUDENS.svg" alt="LUDENS">
+      <p class="team-final-desc">Cerita lama, pengalaman baru — Ludens menghidupkan warisan Nusantara lewat permainan interaktif.</p>
+      <footer class="footer">© 2026 by LUDENS</footer>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- BUILDING CharName (shared modal) -->
+<div id="charname-modal" class="charname-modal" hidden role="dialog" aria-modal="true" aria-labelledby="charname-title">
+  <div class="charname-backdrop" data-close></div>
+  <div class="charname-card">
+    <button class="charname-x" id="charname-x" type="button" aria-label="Tutup">×</button>
+    <div class="charname-left" id="charname-left"></div>
+    <div class="charname-right">
+      <span class="charname-kicker" id="charname-kicker">CHARACTER</span>
+      <h3 class="charname-title" id="charname-title"></h3>
+      <p class="charname-cat" id="charname-cat"></p>
+      <p class="charname-desc" id="charname-desc"></p>
+    </div>
+    <button class="btn btn-back charname-back" id="charname-close" type="button">Kembali</button>
+  </div>
+</div>
+
+<div class="rules-modal" id="rules-modal" hidden role="dialog" aria-modal="true" aria-label="Panduan bermain">
+  <button class="rules-backdrop" type="button" data-rules-close aria-label="Tutup panduan"></button>
+  <div class="rules-sheet">
+    <div class="rules-image-viewport"><img id="rules-image" src="" alt="Panduan permainan"></div>
+    <div class="rules-actions"><button class="btn btn-dark rules-zoom" type="button" id="rules-zoom">Perbesar</button><button class="btn btn-dark rules-return" type="button" data-rules-close>Kembali</button></div>
+  </div>
+</div>
+
+<script src="js/sections/ganesya.js"></script>
+<script src="js/sections/rules-modal.js"></script>
+<script src="js/core/config.js"></script>
+<script src="js/components/memoracards.js"></script>
+<script src="js/sections/anvesha-dieline.js"></script>
+<script src="js/core/anvesha-loader.js"></script>
+<script src="js/sections/landing.js"></script>
+<script src="js/core/ludens-loader.js"></script>
+<script src="js/main.js"></script>
+<script src="js/core/preloader.js"></script>
+</body>
+</html>
